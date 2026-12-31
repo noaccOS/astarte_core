@@ -1,5 +1,5 @@
 [
-  import_deps: [:ecto, :protobuf],
+  import_deps: [:ecto, :protobuf, :skogsra],
   inputs: [
     "lib/**/*.{ex,exs}",
     "test/**/*.{ex,exs}",

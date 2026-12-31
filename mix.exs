@@ -65,6 +65,7 @@ defmodule Astarte.Core.Mixfile do
       {:protobuf, "~> 0.15"},
       {:jason, "~> 1.2"},
       {:elixir_uuid, "~> 1.2"},
+      {:skogsra, "~> 2.2"},
       {:excoveralls, "~> 0.15", only: :test},
       {:ex_doc, ">= 0.0.0", only: :dev, runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :ci], runtime: false},
